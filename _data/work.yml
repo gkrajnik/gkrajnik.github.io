@@ -1,0 +1,68 @@
+- category: Research
+  id: small-recurrent-networks
+  title: Understanding small recurrent networks
+  meta: "UW–Eau Claire · OSRP · November 2026–present"
+  summary: Examining a sixteen-neuron model to understand how it finds the position of the second-largest number in a sequence.
+  image: /assets/images/small-rnn.svg
+  image_alt: "Schematic of ten inputs, a recurrent model with sixteen hidden units, and prediction of the position of the second-largest input; dots are schematic units, not measured activations."
+  tools: [Python, PyTorch, Jupyter, Matplotlib, Seaborn]
+  details: |
+    #### The research question
+
+    How does a small recurrent neural network identify the position of the second-largest number in a sequence?
+
+    #### What I am investigating
+
+    I am studying a model from the Alignment Research Center's AlgZoo collection that processes ten inputs using sixteen hidden neurons.
+
+    I examine its weights, hidden states, and output scores. Using heatmaps and controlled changes to input sequences, I explore how individual neurons respond and how information changes as the model processes a sequence.
+
+    The goal is to develop a clearer explanation of the model's internal computation.
+
+- category: Research
+  id: factual-representations
+  title: Factual representations during roleplay
+  meta: "UW–Eau Claire · OSRP · June–August 2026"
+  summary: Using linear probes to study how Gemma models represent factual information as roleplay and conversational topics change.
+  image: /assets/images/roleplay-probing.svg
+  image_alt: "Workflow illustration of factual prompts, roleplay context, and a topic change, followed by inspection of hidden activations using linear probes; no experimental measurements are depicted."
+  tools: [Gemma, Linear probing, Hugging Face, SLURM, CUDA]
+  repo_url: https://github.com/gkrajnik/Mechanistic-Research
+  repo_label: View the research repository
+  details: |
+    #### The research question
+
+    How do language models represent factual information during roleplay, and what changes when the conversation moves to a new topic?
+
+    #### My work
+
+    I reproduced and extended published experiments using Gemma models and linear probes trained on internal activations. I designed a topic-switch experiment and built a 1,536-example dataset.
+
+    I scaled experiments from local runs to a university GPU cluster using SLURM, CUDA, and Linux/Bash, with models ranging from 1B to 12B parameters.
+
+    #### What the experiments indicated
+
+    Across the model sizes tested, probe results indicated a return toward original factual representations after an average of one to two conversation turns following a topic switch.
+
+- category: Project
+  id: nfl-predictor
+  title: NFL game outcome predictor
+  meta: "Three-person group project · 2026"
+  summary: Combining historical team statistics, prediction functions, and visualizations to estimate regular-season game outcomes.
+  image: /assets/images/nfl-predictor.svg
+  image_alt: "Illustrated football field with generic teams and a workflow from weekly statistics to point comparisons and win probabilities; no real game prediction or measured probability is shown."
+  tools: [Python, pandas, NumPy, Matplotlib]
+  repo_url: https://github.com/gkrajnik/NFL-Predictor
+  repo_label: View the project repository
+  details: |
+    #### What we built
+
+    A Python program that estimates NFL regular-season game outcomes using historical weekly offensive and defensive statistics.
+
+    The program compares team performance through prediction functions and a point-based scoring approach, then displays estimated home and away win probabilities.
+
+    #### My contributions
+
+    - **Data preparation:** cleaning and analyzing team datasets with pandas and NumPy.
+    - **Statistical analysis:** using linear regression to explore relationships between yearly team statistics and wins.
+    - **Visualization:** creating home and away probability visualizations with Matplotlib.
