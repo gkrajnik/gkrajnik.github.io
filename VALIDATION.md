@@ -1,11 +1,17 @@
 # Validation
 
-- Rendered the four pages with a Liquid template engine and Markdown renderer for the included offline preview.
-- Checked for unrendered Liquid, exactly one main heading per page, duplicate IDs, correct navigation selection, local page links, and homepage links to research/project section anchors.
-- Repeated template and local link checks with both an empty base URL and a `/portfolio` base URL.
-- Checked text and button color contrast against the supplied dark palette.
-- No external font or JavaScript requests are needed for the design.
+The supplied source was rendered into the preview with Liquid and Markdown. The following checks passed:
 
-The preview uses Python Liquid and Markdown rendering. It is not a substitute for a production Jekyll build. Ruby/Jekyll was unavailable in this workspace, and a working browser executable could not be obtained, so a full Jekyll build, browser rendering, keyboard interaction, and mobile overflow checks remain unverified. Responsive CSS includes layouts for desktop, tablet, and narrow screens; inspect them in your browser before publishing.
+- Templates, content data, and all four generated pages render without unresolved template expressions.
+- Each page has one main heading and unique IDs.
+- The homepage contains three illustrated, expandable entries and the Home, Research, and Projects navigation targets.
+- All local image, stylesheet, script, page, and section links resolve, both at the domain root and under a `/portfolio` base URL.
+- The old Research and Projects pages contain redirects into the continuous homepage.
+- The removed transition taglines, image captions, and “Scroll to explore” are absent from the rendered homepage.
+- All SVG assets parse correctly, and explicit site colors use the five-color palette.
+- JavaScript syntax checks passed. Executing the navigation script with simulated scroll positions correctly switched the active section, reached 100% scroll progress, and honored the reduced-motion branch.
+- The self-contained preview has embedded CSS, JavaScript, and all image assets.
 
-The source has not been pushed to GitHub or published.
+Ruby/Jekyll and a working browser executable were unavailable in this workspace. A production Jekyll build, visual browser rendering, and mobile interaction checks remain to be completed in your browser or by GitHub Pages. The compatible preview renderer is not a substitute for a production Jekyll build.
+
+The illustrations show workflows and model structure, not experimental measurements or validated prediction accuracy. No files have been committed or published to your GitHub repository.

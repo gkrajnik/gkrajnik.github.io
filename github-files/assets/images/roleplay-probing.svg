@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">Probing representations across conversational contexts</title>
+  <desc id="desc">Workflow illustration of factual prompts, roleplay context, and a topic change, followed by inspection of hidden activations using linear probes. No experimental measurements are depicted.</desc>
+  <style>
+    :root{--black:#000807;--gray:#A2A3BB;--soft:#9395D3;--periwinkle:#B3B7EE;--white:#FBF9FF;--raised:color-mix(in srgb,var(--black) 86%,var(--soft))}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.box{fill:var(--raised);stroke:var(--soft);stroke-opacity:.65}.line{fill:none;stroke:var(--soft);stroke-width:1.5}.label{fill:var(--white);font-size:14px}.small{fill:var(--gray);font-size:12px}.arrow{fill:var(--soft)}.analysis{fill:var(--raised);stroke:var(--soft)}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path class="arrow" d="M0 0L7 3.5L0 7Z"/></marker></defs>
+  <text x="20" y="30" class="small" letter-spacing="1.5">CONTEXT &amp; REPRESENTATIONS</text>
+  <rect class="box" x="20" y="65" width="110" height="70" rx="12"/><rect class="box" x="155" y="65" width="110" height="70" rx="12"/><rect class="box" x="290" y="65" width="110" height="70" rx="12"/>
+  <text class="label" x="75" y="95" text-anchor="middle">Factual</text><text class="label" x="75" y="116" text-anchor="middle">prompt</text><text class="label" x="210" y="95" text-anchor="middle">Roleplay</text><text class="label" x="210" y="116" text-anchor="middle">context</text><text class="label" x="345" y="95" text-anchor="middle">New</text><text class="label" x="345" y="116" text-anchor="middle">topic</text>
+  <path class="line" d="M133 100H149" marker-end="url(#arrow)"/><path class="line" d="M268 100H284" marker-end="url(#arrow)"/><path class="line" d="M75 139V153H345V139M210 153V175" marker-end="url(#arrow)"/>
+  <rect class="analysis" x="20" y="184" width="380" height="70" rx="12"/><text class="label" x="210" y="213" text-anchor="middle">Inspect hidden activations</text><text class="small" x="210" y="236" text-anchor="middle">Linear probes · representation analysis</text>
+</svg>
