@@ -1,0 +1,17 @@
+<svg viewBox="0 0 620 450" xmlns="http://www.w3.org/2000/svg">
+  <g class="node-halo">
+    <circle cx="70" cy="90" r="17"/><circle cx="70" cy="225" r="17"/><circle cx="70" cy="360" r="17"/>
+    <circle cx="240" cy="55" r="20"/><circle cx="240" cy="170" r="20"/><circle cx="240" cy="285" r="20"/><circle cx="240" cy="400" r="20"/>
+    <circle cx="425" cy="105" r="20"/><circle cx="425" cy="225" r="20"/><circle cx="425" cy="345" r="20"/>
+    <circle cx="580" cy="155" r="17"/><circle cx="580" cy="300" r="17"/>
+  </g>
+  <g class="wire"><path d="M70 90L240 55M70 90L240 170M70 90L240 285M70 90L240 400 M70 225L240 55M70 225L240 170M70 225L240 285M70 225L240 400 M70 360L240 55M70 360L240 170M70 360L240 285M70 360L240 400 M240 55L425 105M240 55L425 225M240 55L425 345 M240 170L425 105M240 170L425 225M240 170L425 345 M240 285L425 105M240 285L425 225M240 285L425 345 M240 400L425 105M240 400L425 225M240 400L425 345 M425 105L580 155M425 105L580 300 M425 225L580 155M425 225L580 300 M425 345L580 155M425 345L580 300"/></g>
+  <g class="signal"><path d="M70 90L240 170L425 225L580 155"/><path d="M70 360L240 285L425 345L580 300"/></g>
+  <g class="signal second"><path d="M70 225L240 55L425 105L580 300"/><path d="M70 90L240 400L425 225L580 155"/></g>
+  <g>
+    <circle class="node" cx="70" cy="90" r="4"/><circle class="node" cx="70" cy="225" r="4"/><circle class="node" cx="70" cy="360" r="4"/>
+    <circle class="node" cx="240" cy="55" r="5"/><circle class="node" cx="240" cy="170" r="5"/><circle class="node" cx="240" cy="285" r="5"/><circle class="node" cx="240" cy="400" r="5"/>
+    <circle class="node" cx="425" cy="105" r="5"/><circle class="node" cx="425" cy="225" r="5"/><circle class="node" cx="425" cy="345" r="5"/>
+    <circle class="node" cx="580" cy="155" r="4"/><circle class="node" cx="580" cy="300" r="4"/>
+  </g>
+</svg>

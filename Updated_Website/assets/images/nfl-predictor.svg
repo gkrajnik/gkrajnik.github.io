@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+  <title id="title">NFL game outcome predictor workflow</title>
+  <desc id="desc">Illustrated football field with generic teams and a workflow from weekly statistics to point comparisons and win probabilities. No real game prediction or measured probability is shown.</desc>
+  <style>
+    :root{--black:#000807;--gray:#A2A3BB;--soft:#9395D3;--periwinkle:#B3B7EE;--white:#FBF9FF;--raised:color-mix(in srgb,var(--black) 86%,var(--soft))}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.box{fill:var(--raised);stroke:var(--soft);stroke-opacity:.65}.line{fill:none;stroke:var(--soft);stroke-width:1.5}.small{fill:var(--gray);font-size:12px}.arrow{fill:var(--soft)}.field{fill:var(--raised);stroke:var(--gray)}.endzone{fill:var(--soft);opacity:.45}.field-lines{stroke:var(--gray);stroke-opacity:.3}.team{fill:var(--white);font-size:17px;font-weight:600}.football{fill:var(--soft);stroke:var(--white)}.laces{stroke:var(--black);fill:none;stroke-width:1.5}
+  </style>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path class="arrow" d="M0 0L7 3.5L0 7Z"/></marker></defs>
+  <text x="20" y="29" class="small" letter-spacing="1.5">FROM TEAM DATA TO PREDICTIONS</text>
+  <rect class="field" x="18" y="49" width="384" height="145" rx="10"/><rect class="endzone" x="19" y="50" width="32" height="143" rx="8"/><rect class="endzone" x="369" y="50" width="32" height="143" rx="8"/>
+  <g class="field-lines"><path d="M65 60V183M101 60V183M137 60V183M173 60V183M210 60V183M247 60V183M283 60V183M319 60V183M355 60V183"/><path d="M52 80H368M52 163H368" stroke-dasharray="3 10"/></g>
+  <text class="team" x="110" y="128" text-anchor="middle">TEAM A</text><text class="team" x="310" y="128" text-anchor="middle">TEAM B</text>
+  <g transform="translate(210 121) rotate(-30)"><ellipse class="football" rx="25" ry="15"/><path class="laces" d="M-11 0H11M-7 -4V4M0 -4V4M7 -4V4"/></g>
+  <rect class="box" x="18" y="222" width="110" height="36" rx="8"/><rect class="box" x="155" y="222" width="110" height="36" rx="8"/><rect class="box" x="292" y="222" width="110" height="36" rx="8"/>
+  <text class="small" x="73" y="245" text-anchor="middle">Weekly stats</text><text class="small" x="210" y="245" text-anchor="middle">Point comparison</text><text class="small" x="347" y="245" text-anchor="middle">Win probability</text>
+  <path class="line" d="M132 240H148" marker-end="url(#arrow)"/><path class="line" d="M269 240H285" marker-end="url(#arrow)"/>
+</svg>

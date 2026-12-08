@@ -1,0 +1,25 @@
+title: Garrett Krajnik
+author: Garrett Krajnik
+description: AI student and undergraduate researcher studying how neural networks
+  represent and process information.
+url: https://gkrajnik.github.io
+baseurl: ''
+email: gkrajnik06@gmail.com
+github_url: https://github.com/gkrajnik
+footer_description: AI & mechanistic interpretability
+timezone: America/Chicago
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: pretty
+exclude:
+- Gemfile
+- Gemfile.lock
+- README.md
+- vendor
+- github-files
+- ALL_CODE.md
+- PREVIEW.html
+- START_HERE.md
+- VALIDATION.md

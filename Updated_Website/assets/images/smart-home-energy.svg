@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+<title id="title">Smart home energy management concept</title><desc id="desc">A home connected to energy devices. This is a concept illustration, not a completed app.</desc>
+<style>.line{fill:none;stroke:#B3B7EE;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.muted{fill:none;stroke:#9395D3;stroke-width:1.5;opacity:.55}.panel{fill:#000807;stroke:#9395D3;stroke-width:1.5}.node{fill:#B3B7EE}.halo{fill:#9395D3;opacity:.12}</style>
+<circle class="halo" cx="210" cy="140" r="104"/><circle class="muted" cx="210" cy="140" r="116" stroke-dasharray="3 11"/>
+<path class="muted" d="M75 85H120V115M45 195H120V164M300 115V85H345M300 164V195H375"/>
+<rect class="panel" x="44" y="64" width="42" height="42" rx="10"/><path class="line" d="M64 72L56 87H65L62 98L74 82H65Z"/>
+<rect class="panel" x="324" y="64" width="42" height="42" rx="10"/><path class="line" d="M335 78H355V93H335ZM340 73V78M350 73V78M340 93V98M350 93V98"/>
+<rect class="panel" x="24" y="174" width="42" height="42" rx="10"/><path class="line" d="M33 188H57V203H33ZM37 183V188M53 183V188M39 192V199M46 192V199M53 192V199"/>
+<rect class="panel" x="354" y="174" width="42" height="42" rx="10"/><path class="line" d="M366 183V193Q366 203 375 203Q384 203 384 193V183M375 203V209M366 187H384"/>
+<path class="panel" d="M126 128L210 60L294 128V210H126Z"/><path class="line" d="M114 137L210 59L306 137"/>
+<path class="line" d="M209 103L186 144H209L201 178L235 132H212Z"/><path class="muted" d="M153 187H179M241 187H267"/>
+<circle class="node" cx="120" cy="115" r="4"/><circle class="node" cx="300" cy="164" r="4"/>
+</svg>

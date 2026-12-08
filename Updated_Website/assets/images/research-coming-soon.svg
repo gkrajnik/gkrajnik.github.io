@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" role="img" aria-labelledby="title desc">
+<title id="title">Research ideas and notebook</title><desc id="desc">Connected ideas above an open notebook. No measurements or research results are depicted.</desc>
+<style>.line{fill:none;stroke:#B3B7EE;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.muted{fill:none;stroke:#9395D3;stroke-width:1.5;opacity:.55}.panel{fill:#000807;stroke:#9395D3;stroke-width:1.5}.node{fill:#B3B7EE}.halo{fill:#9395D3;opacity:.12}</style>
+<circle class="halo" cx="210" cy="138" r="105"/>
+<path class="muted" d="M92 78L210 45L328 78M92 78L134 137M328 78L286 137M210 45V109"/>
+<circle class="panel" cx="92" cy="78" r="18"/><circle class="panel" cx="210" cy="45" r="18"/><circle class="panel" cx="328" cy="78" r="18"/>
+<circle class="node" cx="92" cy="78" r="5"/><circle class="node" cx="210" cy="45" r="5"/><circle class="node" cx="328" cy="78" r="5"/>
+<path class="panel" d="M81 130Q145 104 210 132Q275 104 339 130V225Q275 202 210 229Q145 202 81 225Z"/>
+<path class="line" d="M210 132V229"/><path class="muted" d="M103 149Q148 135 187 151M103 170Q148 156 187 172M103 191Q148 177 169 188M232 151Q276 135 316 149M232 172Q276 156 316 170M232 193Q276 177 294 187"/>
+<path class="muted" d="M103 242H317"/>
+</svg>
