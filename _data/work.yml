@@ -1,4 +1,16 @@
 - category: Research
+  id: current-research-internship
+  title: Analysis of Larger Models Detecting Inner Change
+  meta: "UW–Eau Claire · Current internship"
+  status: Description coming soon
+  summary: I am currently working on this research internship at UW–Eau Claire. An overview of the work and my contributions is coming soon.
+  image: /assets/images/research-coming-soon.svg
+  image_alt: Abstract illustration of connected research ideas and an open notebook; no results or measurements are shown.
+  tools: []
+  details: |
+    I will share the research focus, my role, and project updates here once the description is ready.
+
+- category: Research
   id: small-recurrent-networks
   title: Understanding small recurrent networks
   meta: "UW–Eau Claire · OSRP · November 2026–present"
@@ -43,6 +55,36 @@
     #### What the experiments indicated
 
     Across the model sizes tested, probe results indicated a return toward original factual representations after an average of one to two conversation turns following a topic switch.
+
+- category: Project
+  id: studyspots-ec
+  title: StudySpotsEC
+  meta: Android application
+  status: Coming soon
+  summary: An Android app for finding study locations in Eau Claire. Project details and a closer look at the app are coming soon.
+  image: /assets/images/studyspots-ec.svg
+  image_alt: Concept illustration of a phone, map pins, and an open book; this is not a screenshot of the app.
+  tools: [Java, Android Studio]
+  details: |
+    I am developing StudySpotsEC, an Android app focused on finding places to study in Eau Claire.
+
+    More about the app, my contributions, and its features is coming soon. The source repository is currently private.
+
+- category: Project
+  id: smart-home-energy-management
+  title: Smart Home Energy Management System
+  meta: Upcoming project
+  status: Coming soon
+  summary: A planned project exploring AI-powered home energy management. More details and development updates are coming soon.
+  image: /assets/images/smart-home-energy.svg
+  image_alt: Illustration of a home connected to an energy circuit; this depicts the project concept, not a completed application.
+  tools: []
+  repo_url: https://github.com/gkrajnik/Smart_Home_Energy_Managment_System
+  repo_label: View the project repository
+  details: |
+    This project will explore how AI can support smarter home energy management.
+
+    I will add the project scope, my contributions, and progress updates as development takes shape. The GitHub repository is available below.
 
 - category: Project
   id: nfl-predictor

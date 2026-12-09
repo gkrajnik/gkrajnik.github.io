@@ -72,6 +72,7 @@ h1 span { color: var(--periwinkle); }
 .visual { margin: 0; padding: 22px; background: radial-gradient(ellipse at 50% 30%, color-mix(in srgb, var(--black) 76%, var(--soft)), var(--raised) 75%); border-right: 1px solid var(--border); display: flex; align-items: center; justify-content: center; }
 .visual img { display: block; width: 100%; height: auto; }
 .card-body { padding: 32px; min-width: 0; }
+.work-status { display: inline-block; margin: 0 0 15px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 5px; background: var(--raised); color: var(--periwinkle); font-size: 14px; font-weight: 600; line-height: 1.4; }
 .card-meta { font-size: 12px; color: var(--periwinkle); line-height: 1.8; margin: 0 0 17px; }
 .expander summary { list-style: none; cursor: pointer; }
 .expander summary::-webkit-details-marker { display: none; }

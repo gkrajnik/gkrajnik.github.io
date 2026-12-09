@@ -1,12 +1,13 @@
 <article class="work-card reveal" id="{{ work.id | escape }}">
   <figure class="visual"><img src="{{ work.image | relative_url }}" alt="{{ work.image_alt | escape }}" width="420" height="280" loading="lazy"></figure>
   <div class="card-body">
+    {% if work.status %}<p class="work-status">{{ work.status | escape }}</p>{% endif %}
     <p class="card-meta">{{ work.meta | escape }}</p>
     <details class="expander">
       <summary><h3>{{ work.title | escape }}<span class="toggle" aria-hidden="true"></span></h3></summary>
       <div class="expanded">{{ work.details | markdownify }}{% if work.repo_url %}<a class="repo" href="{{ work.repo_url | escape }}" target="_blank" rel="noopener">{{ work.repo_label | escape }}</a>{% endif %}</div>
     </details>
     <p class="short-description">{{ work.summary | escape }}</p>
-    <ul class="tags" tabindex="0" aria-label="Tools; scroll horizontally if needed">{% for tool in work.tools %}<li>{{ tool | escape }}</li>{% endfor %}</ul>
+    {% if work.tools.size > 0 %}<ul class="tags" tabindex="0" aria-label="Tools; scroll horizontally if needed">{% for tool in work.tools %}<li>{{ tool | escape }}</li>{% endfor %}</ul>{% endif %}
   </div>
 </article>
